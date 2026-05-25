@@ -1,0 +1,280 @@
+/* إعدادات عامة */
+:root {
+    --primary-color: #FFC107; /* أصفر فاقع للانتباه والإنقاذ */
+    --dark-bg: #1A1A1A; /* لون أسود رمادي شبه الأسفلت */
+    --light-text: #F8F9FA;
+    --card-bg: #2A2A2A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--light-text);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header & Navbar - Flexbox */
+header {
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    color: var(--primary-color);
+    font-weight: 900;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: var(--light-text);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* الأزرار */
+.btn-primary, .btn-large, .btn-submit {
+    background-color: var(--primary-color);
+    color: #000;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background 0.3s ease, transform 0.2s ease;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn-primary:hover, .btn-large:hover, .btn-submit:hover {
+    background-color: #e0a800;
+    transform: scale(1.05);
+}
+
+.btn-large {
+    font-size: 1.2rem;
+    padding: 15px 30px;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.btn-submit {
+    width: 100%;
+    font-size: 1.2rem;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('dark.jpg') center/cover;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+/* قسم الخدمات - CSS Grid */
+.services {
+    padding: 150px 0;
+    background-color: var(--dark-bg);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: var(--primary-color);
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    border-bottom: 4px solid var(--primary-color);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+/* نموذج الطلب (Order Section) */
+.order-section {
+    padding: 80px 0;
+    background-color: #222;
+}
+
+.order-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background-color: #333;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.form-group input:focus, .form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+/* التذييل (Footer) */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #111;
+    color: #888;
+}
+
+/* قسم إزاي بنشتغل - Flexbox */
+.how-it-works {
+    padding: 150px 0;
+    background-color: #111; /* لون أغمق سنة عشان يفصل بين الأقسام */
+}
+
+.steps-flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.step-card {
+    background-color: var(--card-bg);
+    padding: 40px 20px;
+    border-radius: 10px;
+    text-align: center;
+    flex: 1; /* عشان الثلاث خطوات ياخدوا نفس المساحة بالظبط */
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    border: 1px solid #333;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+}
+
+/* رقم الخطوة اللي فوق */
+.step-number {
+    position: absolute;
+    top: -20px;
+    right: 20px;
+    background-color: var(--primary-color);
+    color: #000;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+.step-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.step-card h3 {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.step-card p {
+    color: #ccc;
+    font-size: 0.95rem;
+}
+
+/* زيادة التجاوب مع الموبايل للقسم الجديد */
+@media (max-width: 768px) {
+    .steps-flex {
+        flex-direction: column; /* الخطوات تيجي تحت بعض في الموبايل */
+        gap: 40px;
+    }
+    
+    .step-card {
+        margin-top: 10px;
+    }
+}

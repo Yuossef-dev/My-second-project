@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فوّلني | إنقاذ الطرق وتوصيل الوقود</title>
+    <!-- استدعاء خط Cairo للغة العربية -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="My project.css">
+</head>
+<body>
+
+    <!-- الشريط العلوي (Header) -->
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <h2>فوّلني <span>⚡</span></h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#services">خدماتنا</a></li>
+                    <li><a href="#how-it-works">إزاي بنشتغل؟</a></li>
+                </ul>
+            </nav>
+            <a href="#order" class="btn-primary">اطلب إنقاذ</a>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي (Hero Section) -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>عطلان على الطريق؟<br>بنزينك هيجيلك لحد عندك!</h1>
+            <p>أسرع خدمة توصيل وقود وزيوت طوارئ. إحنا معاك في أي وقت وفي أي مكان عشان تكمل طريقك بأمان.</p>
+            <a href="#order" class="btn-large">اطلب أوردر دلوقتي</a>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات (Services) باستخدام CSS Grid -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">خدمات الإنقاذ بتاعتنا</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <h3>⛽ بنزين 92</h3>
+                    <p>توصيل بنزين 92 نقي لسيارتك بأسرع وقت.</p>
+                </div>
+                <div class="card">
+                    <h3>🚀 بنزين 95</h3>
+                    <p>أداء أعلى وعزم أقوى، بنوصلهولك مكان ما تكون.</p>
+                </div>
+                <div class="card">
+                    <h3>🛢️ سولار</h3>
+                    <p>خدمة توصيل السولار لسيارات النقل والميكروباص.</p>
+                </div>
+                <div class="card">
+                    <h3>💧 زيوت ومياه</h3>
+                    <p>تغيير زيت موتور وتزويد مياه ردياتير على الطريق.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم إزاي بنشتغل؟ (How It Works) -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">إزاي بنشتغل؟ (في ٣ خطوات بس)</h2>
+            <div class="steps-flex">
+                
+                <!-- الخطوة الأولى -->
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">📍</div>
+                    <h3>حدد مكانك</h3>
+                    <p>اكتب موقعك الحالي بدقة على الطريق أو النزلة اللي أنت عطلان عندها.</p>
+                </div>
+
+                <!-- الخطوة الثانية -->
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">📦</div>
+                    <h3>اختار طلبك</h3>
+                    <p>حدد نوع الوقود (بنزين أو سولار) أو الزيت والكمية اللي محتاجها لعربيتك.</p>
+                </div>
+
+                <!-- الخطوة الثالثة -->
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">⚡</div>
+                    <h3>المندوب في الطريق</h3>
+                    <p>أقرب مندوب إنقاذ هيتحرك ليك فوراً بالوقود وجاهز يساعدك تكمل طريقك.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- نموذج الطلب السريع (Order Form) -->
+    <section id="order" class="order-section">
+        <div class="container">
+            <h2 class="section-title">اطلب الدعم فوراً</h2>
+            <form class="order-form">
+                <div class="form-group">
+                    <label>الاسم بالكامل:</label>
+                    <input type="text" placeholder="اكتب اسمك" required>
+                </div>
+                <div class="form-group">
+                    <label>رقم التليفون:</label>
+                    <input type="tel" placeholder="01xxxxxxxxx" required>
+                </div>
+                <div class="form-group">
+                    <label>نوع الخدمة المطلوبة:</label>
+                    <select required>
+                        <option value="">اختار الخدمة...</option>
+                        <option value="92">بنزين 92</option>
+                        <option value="95">بنزين 95</option>
+                        <option value="solar">سولار</option>
+                        <option value="oil">زيت موتور / مياه</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>ماركة ولون العربية:</label>
+                    <input type="text" placeholder="مثال: تويوتا كورولا سوداء" required>
+                </div>
+                <div class="form-group">
+                    <label>موقعك الحالي (عنوان تقريبي):</label>
+                    <input type="text" placeholder="مثال: الدائري قبل نزلة المعادي" required>
+                </div>
+                <button type="submit" class="btn-submit">أرسل الطلب للمندوب</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- التذييل (Footer) -->
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2026 لموقع <strong>فوّلني</strong>.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
